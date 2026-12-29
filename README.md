@@ -1,10 +1,4 @@
-# 🛡️ CyberGuard — Termux Cybersecurity Toolkit
-
-\<p align="center">   \<img src="[https://img.shields.io/badge/CyberGuard-Security_Toolkit-00C853?style=for-the-badge&logo=shield&logoColor=white](https://img.shields.io/badge/CyberGuard-Security_Toolkit-00C853?style=for-the-badge\&logo=shield\&logoColor=white)" alt="CyberGuard">   \<img src="[https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python">   \<img src="[https://img.shields.io/badge/Platform-Android-green?style=for-the-badge&logo=android](https://img.shields.io/badge/Platform-Android-green?style=for-the-badge\&logo=android)" alt="Android">   \<img src="[https://img.shields.io/badge/Environment-Termux-black?style=for-the-badge](https://img.shields.io/badge/Environment-Termux-black?style=for-the-badge)" alt="Termux"> \</p>
-
-\<p align="center">   \*\*A powerful, beginner-friendly cybersecurity and network diagnostic toolkit built with Python for Termux on Android.\*\* \</p>
-
-\<p align="center">   \<a href="[https://github.com/sadiq48/CyberGuard](https://github.com/sadiq48/CyberGuard)">Repository\</a> •   \<a href="#features">Features\</a> •   \<a href="#installation">Installation\</a> •   \<a href="#usage">Usage\</a> \</p>
+# 🛡️ CyberGuard — Termux Cybersecurity Toolki 
 
 ---
 
@@ -147,6 +141,4 @@ If you find CyberGuard useful:
 - Share the project with other learners.
 - Report bugs and suggest improvements.
 
-\<p align="center">   \*\*CYBERGUARD — LEARN • EXPLORE • SECURE\*\* \</p>
-
-\<p align="center">   Made with ❤️ using Python and Termux. \</p>
+\<p alig
