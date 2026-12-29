@@ -102,9 +102,7 @@ CyberGuard/
 
 ### CyberGuard Main Menu
 
-![CyberGuard Main Menu](screenshots/cyberguard-menu.png)
-
-### CyberGuard Features
+![CyberGuard Main Menu](screenshots/cyberguard-menu.jpg)
 
 More screenshots coming soon!
 
