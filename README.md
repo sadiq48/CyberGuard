@@ -1,5 +1,5 @@
 # 🛡️ CyberGuard — Termux Cybersecurity Toolki 
-
+7
 ---
 
 ## 🚀 About CyberGuard
@@ -100,7 +100,13 @@ CyberGuard/
 
 ## 📸 Screenshots
 
-Screenshots of the CyberGuard terminal interface and its features will be added here.
+### CyberGuard Main Menu
+
+![CyberGuard Main Menu](screenshots/cyberguard-menu.png)
+
+### CyberGuard Features
+
+More screenshots coming soon!
 
 ## 🔐 Security and Privacy
 
