@@ -127,7 +127,7 @@ CyberGuard is designed for educational purposes, networking practice and authori
 
 ## 👨‍💻 Developer
 
-**Developer:** Sadiq
+**Developer:** Abubakar yusuf Usman
 
 **GitHub:** [@sadiq48](https://github.com/sadiq48)
 
@@ -145,4 +145,3 @@ If you find CyberGuard useful:
 - Share the project with other learners.
 - Report bugs and suggest improvements.
 
-\<p alig
